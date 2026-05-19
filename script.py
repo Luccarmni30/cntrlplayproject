@@ -20,5 +20,5 @@ for i in funcionario:
 
 
     print("NUMBER =", worker)
-    vasco = month_salary(worker, work_hour, hour_value)
-    print(f"SALARY = U$ {vasco:.2f}")
+    flamengo = month_salary(worker, work_hour, hour_value)
+    print(f"SALARY = U$ {flamengo:.2f}")
